@@ -51,7 +51,7 @@
 		"@devlikeapro/n8n-openapi-node": "^0.1.4",
 		"@n8n/node-cli": "^1.2.1",
 		"eslint": "9.32.0",
-		"prettier": "^3.10.1",
+		"prettier": "^3.10.2",
 		"release-it": "^21.1.2",
 		"typescript": "6.0.3"
 	},
